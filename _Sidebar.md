@@ -1,7 +1,7 @@
 **WiKi**
 * [Home](https://github.com/Abrar1807014/project_cardiacMonitor/wiki)
 
-**Team Memmbers**
+**Team Members**
 * Kazi Abrar Fiyaz
 * Nishat Sadaf Lira
 
