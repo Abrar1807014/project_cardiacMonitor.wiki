@@ -11,3 +11,6 @@
 
 
 ## Project Detail
+This project is to build an app for monitoring blood pressure and heart rate data. When users input their data a comment on the basis of their input will be generated automatically. The comment will state whether their blood pressure is normal or not. 
+The user can also update their data.
+> below are the UI design and UML diagrams for this project
