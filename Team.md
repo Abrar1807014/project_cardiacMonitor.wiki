@@ -1,5 +1,4 @@
-## WiKi
-* [Home](https://github.com/Abrar1807014/project_cardiacMonitor/wiki)
+
 
 ## Team Members
 
