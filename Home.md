@@ -16,6 +16,6 @@ The user can also update their data.
 
 
 ---
-### [Mockup](https://github.com/Abrar1807014/project_cardiacMonitor/blob/master/Story%20board/Story%20board.jpg)
+### [Mockup](https://github.com/Abrar1807014/project_cardiacMonitor/wiki/Mock-up)
 
 
