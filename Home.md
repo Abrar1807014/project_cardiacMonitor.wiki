@@ -14,4 +14,8 @@
 This project is to build an app for monitoring blood pressure and heart rate data. When users input their data a comment on the basis of their input will be generated automatically. The comment will state whether their blood pressure is normal or not. 
 The user can also update their data.
 
-## [Mockup](https://github.com/Abrar1807014/project_cardiacMonitor/blob/master/Mockup/UI%20design.jpeg)
+
+---
+### [Mockup](https://github.com/Abrar1807014/project_cardiacMonitor/blob/master/Story%20board/Story%20board.jpg)
+
+
