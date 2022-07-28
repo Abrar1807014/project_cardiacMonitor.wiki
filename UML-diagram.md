@@ -1,0 +1,1 @@
+<img src="https://github.com/Abrar1807014/project_cardiacMonitor/blob/master/UML/UML%20diagram.jpeg">
